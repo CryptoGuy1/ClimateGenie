@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClimateGenie - Adaptation Planning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gradient-to-br from-green-50 to-blue-50 min-h-screen">
+    <!-- Header -->
+    <header class="bg-white shadow-sm border-b border-gray-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 bg-gradient-to-br from-blue-500 to-green-500 rounded-lg flex items-center justify-center">
+                        <i class="fas fa-leaf text-white text-xl"></i>
+                    </div>
+                    <span class="text-2xl font-bold bg-gradient-to-r from-blue-600 to-green-600 bg-clip-text text-transparent">
+                        ClimateGenie
+                    </span>
+                </div>
+                
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#" class="text-gray-600 hover:text-blue-600">Home</a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600">Chat</a>
+                    <a href="#" class="text-green-600 font-semibold">Planning</a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600">Funding</a>
+                    <a href="#" class="text-gray-600 hover:text-blue-600">About</a>
+                </nav>
+                
+                <div class="flex items-center space-x-4">
+                    <select class="px-3 py-2 border border-gray-300 rounded-lg text-sm">
+                        <option>🇬🇧 English</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-gray-900 mb-3">Climate Adaptation Planning</h1>
+            <p class="text-lg text-gray-600">Create a customized adaptation plan for your region</p>
+        </div>
+
+        <!-- Progress Steps -->
+        <div class="mb-10">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center flex-1">
+                    <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
+                        <i class="fas fa-check"></i>
+                    </div>
+                    <div class="flex-1 h-1 bg-green-600 mx-2"></div>
+                </div>
+                <div class="flex items-center flex-1">
+                    <div class="w-10 h-10 bg-green-600 rounded-full flex items-center justify-center text-white font-bold">
+                        2
+                    </div>
+                    <div class="flex-1 h-1 bg-gray-300 mx-2"></div>
+                </div>
+                <div class="flex items-center flex-1">
+                    <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-500 font-bold">
+                        3
+                    </div>
+                    <div class="flex-1 h-1 bg-gray-300 mx-2"></div>
+                </div>
+                <div class="w-10 h-10 bg-gray-300 rounded-full flex items-center justify-center text-gray-500 font-bold">
+                    4
+                </div>
+            </div>
+            <div class="flex justify-between mt-2 text-sm">
+                <span class="text-green-600 font-semibold">Location</span>
+                <span class="text-green-600 font-semibold">Vulnerabilities</span>
+                <span class="text-gray-500">Priorities</span>
+                <span class="text-gray-500">Review</span>
+            </div>
+        </div>
+
+        <!-- Form Card -->
+        <div class="bg-white rounded-2xl shadow-xl p-8">
+            <div class="mb-6">
+                <h2 class="text-2xl font-bold text-gray-900 mb-2">
+                    <i class="fas fa-exclamation-triangle text-orange-500 mr-2"></i>
+                    Select Climate Vulnerabilities
+                </h2>
+                <p class="text-gray-600">Choose the primary climate risks affecting your region</p>
+            </div>
+
+            <!-- Vulnerability Grid -->
+            <div class="grid md:grid-cols-2 gap-4 mb-6">
+                <!-- Selected -->
+                <div class="border-2 border-blue-600 bg-blue-50 rounded-xl p-5 cursor-pointer hover:shadow-lg transition-all">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-tint text-blue-600 text-2xl mr-3"></i>
+                                <h3 class="text-lg font-bold text-gray-900">Flooding</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Increased rainfall intensity and river flooding</p>
+                        </div>
+                        <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check text-white text-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Selected -->
+                <div class="border-2 border-blue-600 bg-blue-50 rounded-xl p-5 cursor-pointer hover:shadow-lg transition-all">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-water text-blue-600 text-2xl mr-3"></i>
+                                <h3 class="text-lg font-bold text-gray-900">Sea Level Rise</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Coastal inundation and saltwater intrusion</p>
+                        </div>
+                        <div class="w-6 h-6 bg-blue-600 rounded-full flex items-center justify-center flex-shrink-0">
+                            <i class="fas fa-check text-white text-sm"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Unselected -->
+                <div class="border-2 border-gray-300 rounded-xl p-5 cursor-pointer hover:border-blue-400 hover:shadow-md transition-all">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-sun text-orange-500 text-2xl mr-3"></i>
+                                <h3 class="text-lg font-bold text-gray-900">Drought</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Extended dry periods and water scarcity</p>
+                        </div>
+                        <div class="w-6 h-6 border-2 border-gray-300 rounded-full flex-shrink-0"></div>
+                    </div>
+                </div>
+
+                <div class="border-2 border-gray-300 rounded-xl p-5 cursor-pointer hover:border-blue-400 hover:shadow-md transition-all">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-temperature-high text-red-500 text-2xl mr-3"></i>
+                                <h3 class="text-lg font-bold text-gray-900">Heat Waves</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Extreme temperature events</p>
+                        </div>
+                        <div class="w-6 h-6 border-2 border-gray-300 rounded-full flex-shrink-0"></div>
+                    </div>
+                </div>
+
+                <div class="border-2 border-gray-300 rounded-xl p-5 cursor-pointer hover:border-blue-400 hover:shadow-md transition-all">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-wind text-gray-500 text-2xl mr-3"></i>
+                                <h3 class="text-lg font-bold text-gray-900">Storms</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Increased storm intensity and frequency</p>
+                        </div>
+                        <div class="w-6 h-6 border-2 border-gray-300 rounded-full flex-shrink-0"></div>
+                    </div>
+                </div>
+
+                <div class="border-2 border-gray-300 rounded-xl p-5 cursor-pointer hover:border-blue-400 hover:shadow-md transition-all">
+                    <div class="flex items-start justify-between">
+                        <div class="flex-1">
+                            <div class="flex items-center mb-2">
+                                <i class="fas fa-cloud-rain text-blue-400 text-2xl mr-3"></i>
+                                <h3 class="text-lg font-bold text-gray-900">Changing Precipitation</h3>
+                            </div>
+                            <p class="text-sm text-gray-600">Altered rainfall patterns and timing</p>
+                        </div>
+                        <div class="w-6 h-6 border-2 border-gray-300 rounded-full flex-shrink-0"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Info -->
+            <div class="bg-blue-50 border-2 border-blue-200 rounded-xl p-4 mb-6">
+                <div class="flex items-start space-x-3">
+                    <i class="fas fa-info-circle text-blue-600 text-xl mt-1"></i>
+                    <div>
+                        <p class="text-sm text-gray-800">
+                            <strong>Selected vulnerabilities:</strong> Flooding, Sea Level Rise
+                        </p>
+                        <p class="text-xs text-gray-600 mt-1">
+                            These will be used to tailor adaptation strategies specific to your region's climate risks.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <div class="flex items-center justify-between pt-6 border-t border-gray-200">
+                <button class="px-6 py-3 border-2 border-gray-300 text-gray-700 rounded-xl font-semibold hover:bg-gray-50 transition-all">
+                    <i class="fas fa-arrow-left mr-2"></i>
+                    Back
+                </button>
+                <div class="text-center">
+                    <p class="text-sm text-gray-600">Step 2 of 4</p>
+                </div>
+                <button class="px-6 py-3 bg-gradient-to-r from-blue-600 to-green-600 text-white rounded-xl font-semibold hover:shadow-lg transition-all">
+                    Continue
+                    <i class="fas fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Help Card -->
+        <div class="mt-6 bg-white rounded-xl shadow-md p-6">
+            <div class="flex items-start space-x-4">
+                <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center flex-shrink-0">
+                    <i class="fas fa-question text-purple-600"></i>
+                </div>
+                <div>
+                    <h3 class="font-bold text-gray-900 mb-2">Need help choosing vulnerabilities?</h3>
+                    <p class="text-sm text-gray-600 mb-3">
+                        Our AI can analyze climate projections for your region and suggest the most relevant risks.
+                    </p>
+                    <button class="text-sm text-purple-600 font-semibold hover:text-purple-700">
+                        <i class="fas fa-robot mr-1"></i>
+                        Get AI Recommendations
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
