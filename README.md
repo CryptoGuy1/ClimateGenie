@@ -65,7 +65,7 @@ ClimateGenie democratizes access to complex climate science, adaptation strategi
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/yourusername/climate-genie.git
+git clone https://github.com/cryptoguy1/climate-genie.git
 cd climate-genie
 ```
 
